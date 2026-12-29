@@ -95,7 +95,7 @@ dialog.deschis::backdrop{background:rgb(12 14 20/.8)}
 #text .semnatura{margin-top:1.6em;text-align:right;font-size:24px}
 .presata{width:118px;margin:26px 0 8px -10px;rotate:-14deg}
 .inchide{align-self:center;margin-top:auto;padding:14px 18px;font-size:17px;color:var(--visiniu);text-decoration:underline;text-underline-offset:4px}
-.x{position:absolute;right:calc(18px + env(safe-area-inset-right));top:calc(24px + env(safe-area-inset-top));width:44px;height:44px;display:none;place-items:center;color:#5d5364}
+.x{position:absolute;right:calc(8px + env(safe-area-inset-right));top:calc(24px + env(safe-area-inset-top));width:44px;height:44px;display:none;place-items:center;color:#5d5364}
 .citire .x{display:grid}
 @media(min-width:680px){.x{right:calc(50% - 304px)}#text{font-size:21px}}
 
