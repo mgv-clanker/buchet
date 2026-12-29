@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Un buchet</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#1b2634">
+<meta property="og:title" content="Un buchet">
+<meta name="apple-mobile-web-app-title" content="Buchet">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@400;500&family=Mynerve&family=Pixelify+Sans&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <section class="camp-seara" aria-label="Un buchet">
+    <div class="cer" aria-hidden="true"></div>
+    <div class="iarba" aria-hidden="true"></div>
+    <div id="scena" class="scena">
+      <button class="casa" data-loc="casa" aria-label="Casa de la orizont"></button>
+      <div id="spate" class="strat" aria-hidden="true"></div>
+      <div id="buchet" class="buchet" role="button" tabindex="0" aria-label="Buchetul. Fiecare floare are eticheta ei."></div>
+      <div id="eticheta" class="eticheta" role="status" hidden>
+        <i class="sfoara"></i>
+        <div class="carton"><h2></h2><div class="scris"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="date" aria-label="Datele noastre">
+    <div class="cazute" aria-hidden="true">
+      <img src="img/lalea-corai.webp" alt="" loading="lazy" style="width:112px;left:-6px;top:90px;transform:rotate(-64deg)">
+      <img src="img/nuuita-mare.webp" alt="" loading="lazy" style="width:150px;right:-34px;top:205px;transform:rotate(20deg)">
+      <img src="img/narcisa.webp" alt="" loading="lazy" style="width:120px;left:-22px;top:400px;transform:rotate(-38deg)">
+      <img src="img/lalea-neagra.webp" alt="" loading="lazy" style="width:104px;right:-2px;top:520px;transform:rotate(58deg)">
+    </div>
+    <ol id="date"></ol>
+    <p id="contor" class="contor"></p>
+  </section>
+</main>
+
+<dialog id="scrisoare" aria-label="Scrisoarea">
+  <div class="plic" aria-hidden="true">
+    <img src="img/plic-spate.webp" alt="">
+    <div class="foita"></div>
+    <img class="buzunar" src="img/plic-buzunar.webp" alt="">
+    <div class="clapa"><img src="img/plic-clapa.webp" alt=""><img class="captuseala" src="img/plic-captuseala.webp" alt=""></div>
+    <img class="sigiliu" src="img/sigiliu.webp" alt="">
+  </div>
+  <div class="derulare">
+    <article class="foaie">
+      <div id="text"></div>
+      <img class="presata" src="img/nuuita-trei.webp" alt="">
+      <button class="inchide" type="button">Pune scrisoarea la loc</button>
+    </article>
+  </div>
+  <button class="x" type="button" aria-label="Închide scrisoarea"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+</dialog>
+
+<div id="realizare" class="realizare" role="status" lang="en" hidden>
+  <img src="img/pixel-lalea.png" alt="" width="40" height="40">
+  <div><b>Advancement Made!</b><span></span></div>
+</div>
+
+<script src="cheie.js"></script>
+</body>
+</html>
